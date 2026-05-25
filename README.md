@@ -44,6 +44,19 @@ npm start
 - Question management (CRUD operations)
 - Protected routes with authentication middleware
 - RESTful API design
+- Real-time question updates
+
+## API Endpoints
+
+### Authentication
+- `POST /auth/register` - Register new user
+- `POST /auth/login` - Login user
+
+### Questions
+- `GET /questions/all` - Get all questions
+- `POST /questions/add` - Add new question
+- `PUT /questions/update/:id` - Update question
+- `DELETE /questions/delete/:id` - Delete question
 
 ## License
 
